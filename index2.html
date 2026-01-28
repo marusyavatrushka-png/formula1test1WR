@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <title>formula1</title>
+<body>
+    <meta charset="UTF-8">
+<main>
+    <section class="container">
+        <h2>Тест</h2>
+        <form id="formula1-quiz">
+            <div class="page" id="page1"> 
+                <div class="question">
+                    <h3>Какая у тебя любимая команда?</h3>
+                    <div class="answer">
+                        <input type="radio" name="q1" id="q1a1" class="radio" value="A">
+                        <label for="q1a1">McLaren</label>
+                    </div>
+                    <div class = "answer">
+                        <input type = "radio" name = "q1" id="q1a2" class="radio" value="B">
+                        <label for="q1a2">Ferrari</label>
+                        </div>
+                        <div class = "answer">
+                            <input type = "radio" name = "q1" id="q1a3" class="radio" value="C">
+                            <label for="q1a3">RedBull</label>
+                            </div>
+                            </div>
+                            <div class = "actions">
+                                <button type="button" class="next-page">Next</button>
+                    </div>
+                    <div class = "page" id = "page2" style = "display: none;">
+                        <div class="question">
+                            <h3>Твой любимый сезон?</h3>
+                            <div class="answer">
+                                <input type="radio" name="q2" id="q2a1" class="radio" value="A">
+                                <label for="q2a1">2023</label>
+                                </div>
+                                <div class="answer">
+                                    <input type="radio" name="q2" id="q2a2" class="radio" value="B">
+                                    <label for="q2a2">2016</label>
+                                    </div>
+                                    <div class="answer">
+                                        <input type="radio" name="q2" id="q2a3" class="radio" value="C">
+                                        <label for="q2a3">2006</label>
+                                    </div>
+                                </div>
+                                <div class = "actions">
+                                    <button type="button" class="prev-page">Back</button>
+                                    <button type="button" class="next-page">Next</button>
+                                </div>
+                            </div>
+                            <div class = "page" id = "page3" style = "display: none;">
+                                <div class="question">
+                                    <h3>Твой любимый гонщик?</h3>
+                                    <div class="answer">
+                                        <input type="radio" name="q3" id="q3a1" class="radio" value="A">
+                                        <label for="q3a1">Юки Тсунода</label>
+                                        </div>
+                                        <div class="answer">
+                                            <input type="radio" name="q3" id="q3a2" class="radio" value="B">
+                                            <label for="q3a2">Шарль Леклер</label>
+                                            </div>
+                                            <div class="answer">
+                                                <input type="radio" name="q3" id="q3a3" class="radio" value="C">
+                                                <label for="q3a3">Себастьян Феттель</label>
+                                            </div>
+                                        </div>
+                                        <div class = "actions">
+                                            <button type="button" class="prev-page">Back</button>
+                                            <button type="button" class="next-page">Next</button>
+                        </div>
+                    </div>
+                    <div class = "page" id = "page4" style = "display: none;">
+                        <div class="question">
+                            <h3>Что больше всего влияет на победу в чемпионате?</h3>
+                            <div class="answer">
+                                <input type="radio" name="q4" id="q4a1" class="radio" value="A">
+                                <label for="q4a1">Стратегия</label>
+                                </div>
+                                <div class="answer">
+                                    <input type="radio" name="q4" id="q4a2" class="radio" value="B">
+                                    <label for="q4a2">Пилотирование</label>
+                                    </div>
+                                    <div class="answer">
+                                        <input type="radio" name="q4" id="q4a3" class="radio" value="C">
+                                        <label for="q4a3">Работа инженеров</label>
+                                    </div>
+                                </div>
+                                <div class = "actions">
+                                    <button type="button" class="prev-page">Back</button>
+                                    <button type="button" class="next-page">Next</button>
+                </div>
+            </div>
+            <div class = "page" id = "page5" style = "display: none;">
+                <div class="question">
+                    <h3>Какие личностные качества пилота зачастую приводят к победе?</h3>
+                    <div class="answer">
+                        <input type="radio" name="q5" id="q5a1" class="radio" value="A">
+                        <label for="q5a1">Сдержанность</label>
+                        </div>
+                        <div class="answer">
+                            <input type="radio" name="q5" id="q5a2" class="radio" value="B">
+                            <label for="q5a2">Тяга к риску</label>
+                            </div>
+                            <div class="answer">
+                                <input type="radio" name="q5" id="q5a3" class="radio" value="C">
+                                <label for="q5a3">Упорство</label>
+                            </div>
+                        </div>
+                        <div class = "actions">
+                            <button type="button" class="prev-page">Back</button>
+                            <button type="button" class="next-page">Next</button>
+                        </div>
+                    </div>
+                    <div class = "page" id = "page6" style = "display: none;">
+                        <div class="question">
+                            <h3>Твои ожидания по поводу чемпиона мира 2026?</h3>
+                            <div class="answer">
+                                <input type="radio" name="q6" id="q6a1" class="radio" value="A">
+                                <label for="q6a1">Фернандо Алонсо</label>
+                                </div>
+                                <div class="answer">
+                                    <input type="radio" name="q6" id="q6a2" class="radio" value="B">
+                                    <label for="q6a2">Оскар Пиастри</label>
+                                    </div>
+                                    <div class="answer">
+                                        <input type="radio" name="q6" id="q6a3" class="radio" value="C">
+                                        <label for="q6a3">Макс Ферстаппен</label>
+                                    </div>
+                                </div>
+                                <div class = "actions">
+                                    <button type="button" class="prev-page">Back</button>
+                                    <button type="button" class="next-page">Next</button>
+                                </div>
+                            </div>
+                            <div class = "page" id = "page7" style = "display: none;">
+                                <div class="question">
+                                    <h3>Кто больше всех заслужил чемпионство?</h3>
+                                    <div class="answer">
+                                        <input type="radio" name="q7" id="q7a1" class="radio" value="A">
+                                        <label for="q7a1">Оскар Пиастри</label>
+                                        </div>
+                                        <div class="answer">
+                                            <input type="radio" name="q7" id="q7a2" class="radio" value="B">
+                                            <label for="q7a2">Ландо Норрис</label>
+                                            </div>
+                                            <div class="answer">
+                                                <input type="radio" name="q7" id="q7a3" class="radio" value="C">
+                                                <label for="q7a3">Макс Ферстаппен</label>
+                                            </div>
+                                        </div>
+                                        <div class = "actions">
+                                            <button type="button" class="prev-page">Back</button>
+                                            <button type="button" class="next-page">Next</button>
+                                        </div>
+                                    </div>
+                                    <div class = "page" id = "page8" style = "display: none;">
+                                        <div class="question">
+                                            <h3>Лучший гонщик ever?</h3>
+                                            <div class="answer">
+                                                <input type="radio" name="q8" id="q8a1" class="radio" value="A">
+                                                <label for="q8a1">Михаэль Шумахер</label>
+                                                </div>
+                                                <div class="answer">
+                                                    <input type="radio" name="q8" id="q8a2" class="radio" value="B">
+                                                    <label for="q8a2">Ники Лауда</label>
+                                                    </div>
+                                                    <div class="answer">
+                                                        <input type="radio" name="q8" id="q8a3" class="radio" value="C">
+                                                        <label for="q8a3">Айртон Сенна</label>
+                                                    </div>
+                                                </div>
+                                                <div class = "actions">
+                                                    <button type="button" class="prev-page">Back</button>
+                                                    <button type="button" class="next-page">Next</button>
+                                                </div>
+                                            </div>
+                                            <div class = "page" id = "page9" style = "display: none;">
+                                                <div class="question">
+                                                    <h3>Schumacher's nightmare?</h3>
+                                                    <div class="answer">
+                                                        <input type="radio" name="q9" id="q9a1" class="radio" value="A">
+                                                        <label for="q9a1">Кими Райконнен</label>
+                                                        </div>
+                                                        <div class="answer">
+                                                            <input type="radio" name="q9" id="q9a2" class="radio" value="B">
+                                                            <label for="q9a2">Фернандо Алонсо</label>
+                                                            </div>
+                                                            <div class="answer">
+                                                                <input type="radio" name="q9" id="q9a3" class="radio" value="C">
+                                                                <label for="q9a3">Йос Ферстаппен</label>
+                                                            </div>
+                                                        </div>
+                                                        <div class = "actions">
+                                                            <button type="button" class="prev-page">Back</button>
+                                                            <button type="button" class="next-page">Next</button>
+                                                    </div>
+                                                </div>
+                                                <div class = "page" id = "page10" style = "display: none;">
+                                                    <div class="question">
+                                                        <h3>Стратегия Феррари</h3>
+                                                        <div class="answer">
+                                                            <input type="radio" name="q10" id="q10a1" class="radio" value="A">
+                                                            <label for="q10a1">Ее нет</label>
+                                                            </div>
+                                                            <div class="answer">
+                                                                <input type="radio" name="q10" id="q10a2" class="radio" value="B">
+                                                                <label for="q10a2">Тупая</label>
+                                                                </div>
+                                                                <div class="answer">
+                                                                    <input type="radio" name="q10" id="q10a3" class="radio" value="C">
+                                                                    <label for="q10a3">Неэффективная</label>
+                                                                </div>
+                                                            </div>
+                                                            <div class = "actions">
+                                                                <button type="button" class="prev-page">Back</button>
+                                                                <button type="button" class="next-page">Next</button>
+                                                                
+                                                                <div id="results">
+                                                                    <h3>Results</h3>
+                                                                    <div id="score">Your result</div>
+                                                                    <div id="result-text"></div>
+                                                                    <button type="button" id = "restart-quiz">Redo test</button>
+                                                                </div>
+        </form>
+    </section>
+</main>
+
+<script>
+
+<div id="results">
+    </div>
+            <h3>Кто ты из формулы 1:</h3>
+            <div class="driver-type" id="driver-type-result">
+</div>
+document.addEventListener('DOMContentLoaded', function()) {
+        const quizForm = document.getElementById('formula1-quiz');
+        const pages = document.querySelectorAll('.page');
+        const nextButtons = document.querySelectorAll('.next-page');
+        const prevButtons = document.querySelectorAll('.prev-page');
+        const submitButton = document.querySelector('.submit-quiz');
+        const restartButton = document.getElementById('restart-quiz');
+        const resultsDiv = document.getElementById('results');
+        const questionCounter = document.getElementById('question-counter');
+        const progressBar = document.getElementById('progress-bar');
+</script>
+}
+let currentPage = 0;
+    const totalPages = 10;
+    function showPage(pageIndex) {
+        pages.forEach((page, index) => {
+            if (index === pageIndex) {
+                page.classList.add('active');
+            } else {
+                page.classList.remove('active');
+            }
+        })
+        };
+        
+        nextButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            const currentPageElement = pages[currentPage];
+            const selectedAnswer = currentPageElement.querySelector('input[type="radio"]:checked');
+            
+            if (!selectedAnswer) {
+                alert('Пожалуйста, выберите ответ!');
+                return;
+            }
+            
+            if (currentPage < totalPages - 1) {
+                currentPage++;
+                showPage(currentPage);
+            }
+        });
+    });
+
+    calculateAndShowResults();
+
+    prevButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            if (currentPage > 0) {
+                currentPage--;
+                showPage(currentPage);
+            }
+        });
+    });
+    submitButton.addEventListener('click', function() {
+        const currentPageElement = pages[currentPage];
+        const selectedAnswer = currentPageElement.querySelector('input[type="radio"]:checked');
+    }
+        const answers = [];
+        const radioButtons = document.querySelectorAll('input[type="radio"]:checked');
+        
+        radioButtons.forEach(radio => {
+            answers.push(radio.value);
+        });
+        
+        answers.forEach(answer => {
+            if (answer === 'A') aCount++;
+            else if (answer === 'B') bCount++;
+            else if (answer === 'C') cCount++;
+        });
+    );
+
+    if (aCount >= bCount && aCount >= cCount) {
+            return getDriverType('A');
+        } else if (bCount >= aCount && bCount >= cCount) {
+            return getDriverType('B');
+        } else {
+            return getDriverType('C');
+        }
+        function getDriverType(type) {
+        const drivers = {
+            A: {
+                name: "Льюис Хэмилтон",
+                description: "Вы стратег и перфекционист! Как и Льюис Хэмилтон, вы уделяете внимание деталям, предпочитаете продуманные решения и стремитесь к совершенству. Вы цените стабильность и методичный подход к достижению целей."
+            },
+            B: {
+                name: "Макс Ферстаппен",
+                description: "Вы агрессивный и амбициозный гонщик! Как и Макс Ферстаппен, вы не боитесь рисковать, всегда идете на опережение и готовы бороться до конца. Вы импульсивны, но ваша решительность часто приводит к успеху."
+            },
+            C: {
+                name: "Фернандо Алонсо",
+                description: "Вы опытный и мудрый гонщик! Как и Фернандо Алонсо, вы полагаетесь на свой опыт, умеете адаптироваться к ситуации и находить нестандартные решения. Вы терпеливы и знаете, что победа приходит к тому, кто умеет ждать."
+            }
+        };
+        return drivers[type] || drivers.A;
+    }
+    function showResults(result) {
+        pages.forEach(page => {
+            page.classList.remove('active');
+        });
+        resultsDiv.classList.add('active');
+        const result = calculateResult(answers);
+        showResults(result);
+        function calculateResult(answers) {
+        let aCount = 0, bCount = 0, cCount = 0;
+        }
+ showPage(currentPage);
+}
+<div class="results" id="results">
+            <h2>Результаты теста</h2>
+            <div class="result-card" id="driver-type-result">
+                <!-- Результат будет здесь -->
+            </div>
+            <div class="actions">
+                <button type="button" class="btn restart-btn" id="restart-quiz">Пройти тест снова</button>
+            </div>
+        </div>
+    </section>
+</main>
+</script>
+
+</body>
+</html>
+    
+    
